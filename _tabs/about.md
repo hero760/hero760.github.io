@@ -20,10 +20,9 @@ This blog is where I document those projects: what I built, why I made the choic
 - **Smart home.** Hubspace lighting and UniFi Protect cameras, tied into one setup.
 - **Media server.** Plex and Jellyfin streaming to every screen in the house.
 
-
 ## Outside of tech
 
-My biggest project lately hasn't been technical: it's been my health. I lost 50 pounds in 2026 through a mix of lifting at the gym and logging miles on the walking pad while catching up on shows, and I'm keeping that momentum going.
+My biggest project lately hasn't been technical: it's been my health. I lost 55 pounds in 2026 through a mix of lifting at the gym and logging miles on the walking pad while catching up on shows, and I'm keeping that momentum going.
 
 When I'm not working out, I'm usually out on a hiking trail, hanging out with friends, gaming, or watching anime.
 
