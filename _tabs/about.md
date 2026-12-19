@@ -23,7 +23,9 @@ This blog is where I document those projects: what I built, why I made the choic
 
 ## Outside of tech
 
-When I'm not rebuilding something, I'm usually gaming or catching up on anime.
+My biggest project lately hasn't been technical: it's been my health. I lost 50 pounds in 2026 through a mix of lifting at the gym and logging miles on the walking pad while catching up on shows, and I'm keeping that momentum going.
+
+When I'm not working out, I'm usually out on a hiking trail, hanging out with friends, gaming, or watching anime.
 
 ## Find me
 
