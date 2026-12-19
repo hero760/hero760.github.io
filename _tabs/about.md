@@ -16,7 +16,7 @@ This blog is where I document those projects: what I built, why I made the choic
 - **Backups and recovery.** Version-controlled configs and recovery plans, learned the hard way from a failed storage pool.
 - **Remote access.** Secure access to the lab from anywhere without opening ports to the internet.
 - **Linux and Linux gaming.** Daily-driving CachyOS on AMD hardware, with Steam and Proton for gaming.
-- **Home theater and AV.** A 7.1.2 Atmos system built around a Denon AVR-X6700H and Apple TV.
+- **Home theater and AV.** A 7.2 surround sound system built around a Denon AVR-X6700H and Apple TV.
 - **Smart home.** Hubspace lighting and UniFi Protect cameras, tied into one setup.
 - **Media server.** Plex and Jellyfin streaming to every screen in the house.
 
