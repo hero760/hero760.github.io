@@ -1,0 +1,115 @@
+media:
+  input: assets/img/posts
+  output: /assets/img/posts
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    fields:
+      - name: title
+        type: string
+        required: true
+      - name: date
+        type: date
+      - name: categories
+        type: string
+        list: true
+      - name: tags
+        type: string
+        list: true
+      - name: description
+        type: text
+      - name: image
+        type: object
+        fields:
+          - name: path
+            type: image
+          - name: alt
+            type: string
+      - name: pin
+        type: boolean
+      - name: body
+        type: rich-text
+  - name: contact-options
+    label: Contact options
+    type: file
+    path: _data/contact.yml
+    list: true
+    fields:
+      - name: type
+        type: string
+      - name: icon
+        type: string
+      - name: url
+        type: string
+      - name: noblank
+        type: boolean
+  - name: sharing-options
+    label: Sharing options
+    type: file
+    path: _data/share.yml
+    fields:
+      - name: platforms
+        type: object
+        list: true
+        fields:
+          - name: type
+            type: string
+          - name: icon
+            type: string
+          - name: link
+            type: string
+  - name: about-tab
+    label: About tab
+    type: file
+    path: _tabs/about.md
+    fields:
+      - name: layout
+        type: string
+      - name: icon
+        type: string
+      - name: order
+        type: number
+      - name: body
+        type: rich-text
+  - name: categories-tab
+    label: Categories tab
+    type: file
+    path: _tabs/categories.md
+    fields:
+      - name: layout
+        type: string
+      - name: icon
+        type: string
+      - name: order
+        type: number
+      - name: body
+        type: rich-text
+  - name: tags-tab
+    label: Tags tab
+    type: file
+    path: _tabs/tags.md
+    fields:
+      - name: layout
+        type: string
+      - name: icon
+        type: string
+      - name: order
+        type: number
+      - name: body
+        type: rich-text
+  - name: archives-tab
+    label: Archives tab
+    type: file
+    path: _tabs/archives.md
+    fields:
+      - name: layout
+        type: string
+      - name: icon
+        type: string
+      - name: order
+        type: number
+      - name: body
+        type: rich-text
