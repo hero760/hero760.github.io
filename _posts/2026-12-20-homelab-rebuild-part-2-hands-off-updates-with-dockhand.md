@@ -91,11 +91,12 @@ I went all in: **every container is set to auto-update**. The point of the wish 
 
 I also tried keeping secrets in 1Password with a service account instead of a plaintext `.env`. Compose `.env` values become `op://vault/item/field` references, and it turns out Dockhand has a built-in 1Password secret provider that resolves those references at deploy time. It worked, but I decided it wasn't worth it for this setup and removed it: purged the CLI and its apt repo, deleted the token, and revoked the service account in 1Password. Deleting the token from the server doesn't stop it working; revoking it does.
 
-## Where things stand
+# What I took away
+ 
+- **Pick the tool by the job you want gone.** Every option could start and stop containers. What separated them was how well they took updates off my hands.
+- **Alerting is what makes auto-updates safe.** Updating everything automatically is only comfortable because I hear about it the moment something fails.
+- **Check what's built in before adding more containers.** Both Apprise and Diun turned out to be unnecessary once I saw what Dockhand already did.
 
-- Dockhand is running behind Caddy, with authentication on.
-- Every container auto-updates, with Telegram alerts when something breaks.
-- The Docker host is set up as an environment, ready for a second host via the Hawser agent.
 
 ## What's next
  
