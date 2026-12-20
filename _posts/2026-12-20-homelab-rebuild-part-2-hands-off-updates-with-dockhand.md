@@ -32,13 +32,13 @@ I kept it short:
 
 Portainer is the default answer, and Portainer CE still works, but it mostly gets maintenance rather than new features these days. The newer field turned out to be crowded:
 
-| Tool | Why it was in the running | Why it wasn't the pick |
+| Tool | Strengths | Trade-offs |
 |---|---|---|
 | **Portainer CE** | The incumbent, mature | Feature development is focused on paid tiers |
 | **Dockge** | Dead simple, Compose files stay plain YAML on disk | Compose-only, and it hasn't been tagging releases |
 | **Komodo** | Built for many servers and Git-driven deploys | Heavier (MongoDB + agents) than one or two hosts need |
 | **Arcane** | Fully open source, single binary, multi-host | Young project, config changes between versions |
-| **Dockhand** | Multi-host agent, Compose editor, notifications, auto-updates | Source-available license (free for homelab use) |
+| **Dockhand** ✅ | Auto-updates, notifications, multi-host agent, Compose editor | Source-available license (free for homelab use) | 
 
 Dockhand checked every box: a Hawser agent for additional hosts, a Compose stack editor, scheduled per-container auto-updates, and a notification system that can send to Telegram. Its Business Source License only bites if you sell it as a hosted service, which doesn't apply to a homelab.
 
@@ -97,4 +97,9 @@ I also tried keeping secrets in 1Password with a service account instead of a pl
 - Every container auto-updates, with Telegram alerts when something breaks.
 - The Docker host is set up as an environment, ready for a second host via the Hawser agent.
 
-Next up on the homelab list: backing up Compose files and settings to a Git repo, monitoring, and hardening SSH and the host firewall.
+## What's next
+ 
+- **Config backups:** getting Compose files and service settings into a Git repo.
+- **Monitoring:** uptime checks beyond what Dockhand reports, so I know a service is down before I go to use it.
+- **Hardening access:** key-only SSH, no root login, and host firewall rules.
+- **The second host:** adding it to Dockhand through the Hawser agent when it arrives.
