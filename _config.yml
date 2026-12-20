@@ -16,7 +16,7 @@ timezone: America/Chicago
 
 title: Blitz # the main title
 
-tagline: My blog # it will display as the subtitle
+tagline: Who let the dog in the server rack? # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Notes on M365, Linux, and my homelab.
