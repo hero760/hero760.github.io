@@ -1,6 +1,6 @@
 ---
 title: "Homelab Rebuild, Part 1: Stream, Don't Store"
-date: 2026-12-18
+date: 2026-12-19
 categories:
   - Projects
   - Homelab

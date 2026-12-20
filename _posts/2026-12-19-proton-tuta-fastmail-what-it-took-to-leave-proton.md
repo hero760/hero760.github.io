@@ -1,6 +1,6 @@
 ---
 title: "Proton → Tuta → Fastmail: What It Took to Leave Proton"
-date: 2026-12-18
+date: 2026-12-19
 categories:
   - Projects
   - Privacy

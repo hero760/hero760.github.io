@@ -1,6 +1,6 @@
 ---
 title: "Building This Blog: GitHub Pages, Chirpy, and a CMS"
-date: 2026-12-19
+date: 2026-12-18
 categories:
   - Projects
   - Blog
@@ -14,7 +14,7 @@ tags:
 description: >-
   How I set up this blog with GitHub Pages, the Chirpy theme, and Pages CMS,
   plus the problems I hit along the way.
-pin: true
+pin: false
 ---
 Every homelab project I've done has lived in scattered notes, terminal history, and memory. This blog fixes that. It's where I'll document what I build, why I made the choices I did, and what broke along the way.
 
